@@ -673,7 +673,7 @@ function renderCapexForecastSection() {
 
     <!-- 4. ROIC − WACC 經濟利差與股東價值創造矩陣 (EVA Spread Matrix) -->
     <div class="arch-table-card">
-      <div style="padding:16px 20px; background:linear-gradient(90deg, #09101d, #0f1c30); border-bottom:1px solid var(--border-subtle); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+      <div style="padding:16px 20px; background:linear-gradient(90deg, #f1f5f9, #e2e8f0); border-bottom:1px solid var(--border-subtle); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
         <div>
           <div class="live-pill" style="display:inline-flex; margin-bottom:4px;">
             <span class="live-dot"></span>
