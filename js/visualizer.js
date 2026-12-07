@@ -197,7 +197,7 @@ class SupplyChainVisualizer {
     const links = this.links;
 
     // 定義各欄顏色
-    const stageColors = ['#00ff88', '#38bdf8', '#c084fc', '#ffd700'];
+    const stageColors = ['#059669', '#0284c7', '#7c3aed', '#b45309'];
 
     // 生成連線 SVG Path
     const pathsHtml = links.map(link => {
@@ -267,42 +267,42 @@ class SupplyChainVisualizer {
               <path d="M 0 1 L 9 5 L 0 9 z" fill="#64748b" />
             </marker>
             <marker id="arrow-active" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1 L 9 5 L 0 9 z" fill="#76b900" />
+              <path d="M 0 1 L 9 5 L 0 9 z" fill="#4d7c0f" />
             </marker>
 
             <!-- 網格背景 -->
             <pattern id="topoGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 255, 255, 0.02)" stroke-width="1"/>
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(15, 23, 42, 0.045)" stroke-width="1"/>
             </pattern>
           </defs>
 
           <!-- 背景底色與網格 -->
-          <rect width="1200" height="660" fill="#080e1b" rx="10" />
+          <rect width="1200" height="660" fill="#f8fafc" rx="10" />
           <rect width="1200" height="660" fill="url(#topoGrid)" rx="10" />
 
           <!-- 四大階段頂部表頭橫條 -->
           <g class="topo-stage-headers">
             <!-- Stage 1 -->
-            <rect x="25" y="16" width="245" height="34" rx="6" fill="rgba(0, 255, 136, 0.12)" stroke="#00ff8855" />
-            <text x="147" y="38" text-anchor="middle" fill="#00ff88" font-size="12" font-weight="800">
+            <rect x="25" y="16" width="245" height="34" rx="6" fill="#ecfdf5" stroke="#6ee7b7" />
+            <text x="147" y="38" text-anchor="middle" fill="#047857" font-size="12" font-weight="800">
               🧬 1. 上游：晶圓·封裝·材料·IP
             </text>
 
             <!-- Stage 2 -->
-            <rect x="320" y="16" width="255" height="34" rx="6" fill="rgba(56, 189, 248, 0.12)" stroke="#38bdf855" />
-            <text x="447" y="38" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">
+            <rect x="320" y="16" width="255" height="34" rx="6" fill="#f0f9ff" stroke="#7dd3fc" />
+            <text x="447" y="38" text-anchor="middle" fill="#0369a1" font-size="12" font-weight="800">
               ⚡ 2. 中游：輝達核心與關鍵零組件
             </text>
 
             <!-- Stage 3 -->
-            <rect x="630" y="16" width="245" height="34" rx="6" fill="rgba(192, 132, 252, 0.12)" stroke="#c084fc55" />
-            <text x="752" y="38" text-anchor="middle" fill="#c084fc" font-size="12" font-weight="800">
+            <rect x="630" y="16" width="245" height="34" rx="6" fill="#f5f3ff" stroke="#c4b5fd" />
+            <text x="752" y="38" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="800">
               🏗️ 3. 中游：AI 伺服器整櫃代工
             </text>
 
             <!-- Stage 4 -->
-            <rect x="930" y="16" width="245" height="34" rx="6" fill="rgba(255, 215, 0, 0.12)" stroke="#ffd70055" />
-            <text x="1052" y="38" text-anchor="middle" fill="#ffd700" font-size="12" font-weight="800">
+            <rect x="930" y="16" width="245" height="34" rx="6" fill="#fffbeb" stroke="#fcd34d" />
+            <text x="1052" y="38" text-anchor="middle" fill="#b45309" font-size="12" font-weight="800">
               ☁️ 4. 下游：四大 CSP·超算·主權 AI
             </text>
           </g>
@@ -337,7 +337,7 @@ class SupplyChainVisualizer {
       '🏗️ 中游整機 ODM 代工 (System ODM)',
       '☁️ 下游買方與算力落地 (Downstream CSPs)'
     ];
-    const stageColors = ['#00ff88', '#38bdf8', '#c084fc', '#ffd700'];
+    const stageColors = ['#059669', '#0284c7', '#7c3aed', '#b45309'];
     const curStageColor = stageColors[node.stage - 1];
 
     inspectorEl.innerHTML = `
@@ -347,15 +347,15 @@ class SupplyChainVisualizer {
             <div style="font-size:11px; font-weight:700; color:${curStageColor}; text-transform:uppercase;">
               ${stageNames[node.stage - 1]}
             </div>
-            <h3 style="font-size:18px; font-weight:900; color:#fff; margin-top:2px;">
+            <h3 style="font-size:18px; font-weight:900; color:#0f172a; margin-top:2px;">
               ${node.name}
             </h3>
-            <div style="font-size:12px; color:#94a3b8; font-family:var(--font-mono); margin-top:2px;">
-              代表廠商：<strong style="color:#f8fafc;">${node.sub}</strong>
+            <div style="font-size:12px; color:#475569; font-family:var(--font-mono); margin-top:2px;">
+              代表廠商：<strong style="color:#0f172a;">${node.sub}</strong>
             </div>
           </div>
           <div style="text-align:right;">
-            <div style="font-size:10px; color:#94a3b8;">預估毛利率區間</div>
+            <div style="font-size:10px; color:#475569;">預估毛利率區間</div>
             <div style="font-size:20px; font-weight:900; color:${curStageColor}; font-family:var(--font-mono);">
               ${node.margin}
             </div>
@@ -369,17 +369,17 @@ class SupplyChainVisualizer {
           </div>
           <div class="topo-metric-box">
             <span class="metric-label">📊 供應份額與地位：</span>
-            <span class="metric-val" style="color:#a3e635;">${node.share}</span>
+            <span class="metric-val" style="color:#3f6212;">${node.share}</span>
           </div>
           <div class="topo-metric-box" style="grid-column: 1 / -1;">
             <span class="metric-label">🛡️ 核心競爭護城河與壁壘：</span>
-            <span class="metric-val" style="color:#cbd5e1;">${node.moat}</span>
+            <span class="metric-val" style="color:#334155;">${node.moat}</span>
           </div>
         </div>
 
         <div class="topo-inspector-footer">
           <div class="topo-ticker-pills">
-            <span style="font-size:11px; color:#94a3b8; margin-right:4px;">關聯股票：</span>
+            <span style="font-size:11px; color:#475569; margin-right:4px;">關聯股票：</span>
             ${node.tickers.map(t => `
               <button class="inspector-ticker-btn" data-ticker="${t}">
                 🔍 觀察 ${t}
@@ -436,10 +436,10 @@ class SupplyChainVisualizer {
                 <span class="live-dot"></span>
                 <span>動態互動拓撲 · 全球 AI 算力骨幹路徑</span>
               </div>
-              <h2 style="font-size:20px; font-weight:900; color:#fff;">
+              <h2 style="font-size:20px; font-weight:900; color:#0f172a;">
                 🌐 輝達 AI 上中下游全球產業鏈視覺拓撲圖 (Interactive Topology Flowchart)
               </h2>
-              <p style="font-size:12px; color:#94a3b8; margin-top:3px;">
+              <p style="font-size:12px; color:#475569; margin-top:3px;">
                 點擊下方任意節點（如台積電、水冷散熱、廣達、微軟），系統將自動以綠色動態光流高亮其「上游供應商」與「下游客戶」之產值傳導脈絡。
               </p>
             </div>
@@ -464,7 +464,7 @@ class SupplyChainVisualizer {
         <!-- 分割線 -->
         <div style="display:flex; align-items:center; gap:16px; margin: 30px 0 20px 0;">
           <div style="flex:1; height:1px; background:var(--border-subtle);"></div>
-          <div style="font-size:13px; font-weight:800; color:#a3e635; display:flex; align-items:center; gap:6px;">
+          <div style="font-size:13px; font-weight:800; color:#3f6212; display:flex; align-items:center; gap:6px;">
             <span>📑</span> 深度賽道卡片清單與關鍵份額 (Detailed Sector Catalog)
           </div>
           <div style="flex:1; height:1px; background:var(--border-subtle);"></div>
@@ -472,8 +472,8 @@ class SupplyChainVisualizer {
 
         <!-- 賽道聚焦篩選器 -->
         <div class="sc-filter-bar">
-          <div style="font-size:13px; font-weight:700; color:#fff; display:flex; align-items:center; gap:6px;">
-            <span style="color:#76b900;">⚡</span> 賽道篩選器：
+          <div style="font-size:13px; font-weight:700; color:#0f172a; display:flex; align-items:center; gap:6px;">
+            <span style="color:#4d7c0f;">⚡</span> 賽道篩選器：
           </div>
           <div class="sc-filter-chips">
             <button class="sc-filter-btn ${this.currentFilter === 'all' ? 'active' : ''}" data-filter="all">全部生態 (All)</button>
@@ -508,8 +508,8 @@ class SupplyChainVisualizer {
         <div class="sc-tier-card" style="border-top: 3px solid ${tier.color};">
           <div class="sc-tier-header">
             <div>
-              <h2 style="font-size:18px; font-weight:800; color:#fff;">${tier.nameZh}</h2>
-              <div style="font-size:11px; color:#94a3b8; font-family:var(--font-mono); margin-top:2px;">${tier.nameEn}</div>
+              <h2 style="font-size:18px; font-weight:800; color:#0f172a;">${tier.nameZh}</h2>
+              <div style="font-size:11px; color:#475569; font-family:var(--font-mono); margin-top:2px;">${tier.nameEn}</div>
             </div>
             <span class="sc-tier-badge" style="background:${tier.accent}; color:${tier.color}; border:1px solid ${tier.color}55;">
               ${sectors.length} 個關鍵技術賽道
@@ -529,7 +529,7 @@ class SupplyChainVisualizer {
                 <div class="sc-dynamics-text">${sec.marketDynamics}</div>
 
                 <div class="sc-players-list">
-                  <div style="font-size:11px; font-weight:700; color:#94a3b8; margin-bottom:6px;">🎯 核心領頭羊與供應份額：</div>
+                  <div style="font-size:11px; font-weight:700; color:#475569; margin-bottom:6px;">🎯 核心領頭羊與供應份額：</div>
                   ${sec.keyPlayers.map(p => `
                     <div class="sc-player-row">
                       <div class="sc-player-name">
@@ -537,8 +537,8 @@ class SupplyChainVisualizer {
                         <span class="sc-player-status">${p.status || ''}</span>
                       </div>
                       <div class="sc-player-role">${p.role}</div>
-                      ${p.share ? `<div class="sc-player-share">份額: <strong style="color:#76b900;">${p.share}</strong></div>` : ''}
-                      ${p.capex2025 ? `<div class="sc-player-share">2025 CapEx: <strong style="color:#38bdf8;">${p.capex2025}</strong></div>` : ''}
+                      ${p.share ? `<div class="sc-player-share">份額: <strong style="color:#4d7c0f;">${p.share}</strong></div>` : ''}
+                      ${p.capex2025 ? `<div class="sc-player-share">2025 CapEx: <strong style="color:#0284c7;">${p.capex2025}</strong></div>` : ''}
                     </div>
                   `).join('')}
                 </div>

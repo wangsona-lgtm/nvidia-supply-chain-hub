@@ -212,7 +212,7 @@ window.CAPEX_FORECAST_DATA = {
       wacc: "10.8%",
       spread: "+71.7%",
       status: "極致價值創造怪物 (全球第一)",
-      color: "#76b900",
+      color: "#4d7c0f",
       analysis: "無晶圓廠輕資產營運 + 75% 壟斷級毛利率，投入資本極少卻產出龐大 NOPAT，創造資本市場史上最狂暴的經濟利差！"
     },
     {
@@ -267,7 +267,7 @@ window.CAPEX_FORECAST_DATA = {
       wacc: "8.2%",
       spread: "+22.3%",
       status: "重資本奇蹟 (先進製程獨霸)",
-      color: "#00ff88",
+      color: "#059669",
       analysis: "年年投入逾 300 億美元高額 CapEx，但因先進製程定價權無人能比，ROIC 高達 30.5%，顛覆重資產行業低利差宿命！"
     },
     {
@@ -278,7 +278,7 @@ window.CAPEX_FORECAST_DATA = {
       wacc: "7.8%",
       spread: "+20.2%",
       status: "利基型零組件毛利王 (>65%)",
-      color: "#ffd700",
+      color: "#b45309",
       analysis: "全球高階伺服器導軌市佔 >85%，上千項專利構築無敵定價權，小型製造業創造出媲美軟體巨頭的極高經濟利差。"
     },
     {
@@ -289,7 +289,7 @@ window.CAPEX_FORECAST_DATA = {
       wacc: "7.5%",
       spread: "+10.7%",
       status: "高效周轉價值創造",
-      color: "#c084fc",
+      color: "#7c3aed",
       analysis: "毛利率雖僅 7%~9%，但存貨周轉率高達 8~10 次/年，資產運用極其精準，在台灣低資金成本環境下穩健享有 10% 以上正利差。"
     }
   ],

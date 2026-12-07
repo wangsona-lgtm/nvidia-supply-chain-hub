@@ -24,7 +24,7 @@ window.NVIDIA_SUPPLY_CHAIN_DATA = {
       id: "upstream",
       nameZh: "🧬 上游：先進半導體、材料與關鍵晶片核心",
       nameEn: "Upstream: Foundry, Packaging, Memory & IP",
-      color: "#00ff88",
+      color: "#059669",
       accent: "rgba(0, 255, 136, 0.15)",
       description: "決定 AI 算力物理極限的底層基石。包含 3nm 晶圓代工、CoWoS-L 先進封裝、HBM3e 高頻寬記憶體、矽光子光電轉換、垂直探針卡與晶片設計軟體。",
       sectors: [
@@ -96,7 +96,7 @@ window.NVIDIA_SUPPLY_CHAIN_DATA = {
       id: "midstream",
       nameZh: "⚡ 中游：算力核心、水冷散熱、電網電源與整機整合",
       nameEn: "Midstream: GPU Platform, Liquid Cooling, Power & ODM",
-      color: "#38bdf8",
+      color: "#0284c7",
       accent: "rgba(56, 189, 248, 0.15)",
       description: "台灣科技島最核心的獲利主戰場！涵蓋從 GPU 主板、ABF 高階載板、NVLink 銅纜高速背板、120kW 水冷散熱（水冷板、CDU、歧管）、140kW 特高壓電源，到千萬元級 AI 整機櫃組裝代工。",
       sectors: [
@@ -161,7 +161,7 @@ window.NVIDIA_SUPPLY_CHAIN_DATA = {
       id: "downstream",
       nameZh: "☁️ 下游：雲端巨頭 (CSP)、主權 AI 與落地應用生態",
       nameEn: "Downstream: Hyperscalers, Sovereign AI & Neoclouds",
-      color: "#ffd700",
+      color: "#b45309",
       accent: "rgba(255, 215, 0, 0.15)",
       description: "最終買單資本支出 (CapEx) 的金主與算力消耗者！包含全球四大 CSP 雲端巨擘、新興純 AI 算力雲 (CoreWeave)、馬斯克 xAI 巨型算力中心，以及沙烏地、阿聯酋等百億美元國家級主權 AI 投資案。",
       sectors: [
